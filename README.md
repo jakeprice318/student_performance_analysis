@@ -56,11 +56,12 @@ Preview:
 
 ---
 
-##  Key Insights
-- Higher attendance correlates with stronger exam performance.
-- Increased study hours show diminishing returns after a threshold.
-- Students with tutoring sessions generally performed better.
-- Score improvement distribution shows majority clustered near neutral change.
+## Key Insights
+
+- **Attendance matters:** Students with higher attendance generally achieved stronger exam results, with the 90–100% attendance group achieving the highest average score.
+- **Study hours correlate with performance:** Students who studied for more hours generally achieved better exam results, suggesting a positive relationship between study time and academic performance.
+- **Tutoring shows a positive association:** Students with tutoring sessions generally achieved slightly higher average exam scores, although the differences were relatively modest.
+- **Score improvement was limited:** Most students experienced relatively little change in their scores, with approximately 32.39% improving by more than one point.
 
 ---
 
