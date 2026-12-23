@@ -1,73 +1,75 @@
 # Student Performance Analysis
 
-##  Project Overview
-This project analyses factors affecting student exam performance using SQL and Tableau.
+## Project Overview
 
-The objective was to identify relationships between:
-- Study hours
-- Attendance levels
-- Tutoring sessions
-- Score improvement
+This project explores the factors associated with student academic performance using SQL and Tableau.
 
----
+The aim was to investigate how factors such as attendance, hours studied and tutoring relate to exam results, identify patterns within the data, and translate the findings into practical recommendations for an educational provider.
 
-##  Tools Used
-- MySQL (Data Analysis)
-- Tableau Public (Dashboard & Visualisation)
+The analysis was carried out using SQL for data exploration and aggregation, with Tableau used to create an interactive dashboard.
 
----
+## Tools Used
 
-##  Key Metrics Built
-- Average Score Change
-- % of Students Improved
-- Average Exam Score
-- Total Students
+- **SQL (MySQL):** Data exploration, aggregation, calculated fields and analysis.
+- **Tableau:** Data visualisation, dashboard development and KPI reporting.
 
----
+## Key Analysis Areas
 
-##  Analysis Performed (SQL)
-Example queries included:
+The project investigates four main areas:
 
-- Average score by attendance band
-- Average score by tutoring sessions
-- Score change distribution
-- Study hours vs exam score
+1. **Attendance and exam performance** – Comparing average exam scores across attendance bands.
+2. **Study hours and exam performance** – Exploring the relationship between time spent studying and exam results.
+3. **Tutoring and exam performance** – Comparing average scores across different levels of tutoring participation.
+4. **Score change distribution** – Examining how score changes are distributed across the student population.
 
-Full SQL script available:
-`sql_queries/student_performance_analysis.sql`
+## Key Findings
 
----
+- **Attendance:** Students in higher attendance bands generally achieved higher average exam scores, suggesting a positive relationship between attendance and academic performance.
+- **Study hours:** More study hours were generally associated with higher exam scores, although the relationship was relatively modest and appeared to level off at higher study-hour levels.
+- **Tutoring:** Students who received tutoring generally achieved higher average scores, although the differences between tutoring groups were relatively small.
+- **Score changes:** The average score change was -7.84 points, while 32.39% of students recorded an improvement. This suggests that score improvements were not typical across the dataset.
 
-##  Tableau Dashboard
-The dashboard highlights:
+## Dashboard Overview
 
-- KPI overview
-- Study hours vs average exam score
-- Attendance band impact
-- Tutoring session comparison
-- Score change distribution 
+The Tableau dashboard brings the analysis together through four KPI indicators and four visualisations.
 
-Dashboard file:
-`tableau_dashboard/Student_Performance_Dashboard.twbx`
+**Key Performance Indicators:**
+- Total Students: 6,607
+- Average Exam Score: 67.24
+- Average Score Change: -7.84 points
+- Students Improved: 32.39%
 
-Preview:
+**Visualisations:**
+- Hours Studied vs Average Exam Score
+- Attendance Band vs Average Exam Score
+- Tutoring Sessions vs Average Exam Score
+- Score Change Distribution
 
-![Dashboard Screenshot](screenshots/dashboard.png)
+![Student Performance Dashboard](images/student-performance-dashboard.png)
 
----
+## Recommendations
 
-## Key Insights
+Based on the findings, the following actions could be considered by an educational provider:
 
-- **Attendance matters:** Students with higher attendance generally achieved stronger exam results, with the 90–100% attendance group achieving the highest average score.
-- **Study hours correlate with performance:** Students who studied for more hours generally achieved better exam results, suggesting a positive relationship between study time and academic performance.
-- **Tutoring shows a positive association:** Students with tutoring sessions generally achieved slightly higher average exam scores, although the differences were relatively modest.
-- **Score improvement was limited:** Most students experienced relatively little change in their scores, with approximately 32.39% improving by more than one point.
+1. **Monitor attendance more closely:** Higher attendance is associated with stronger exam performance. Schools could identify students with lower attendance and investigate potential barriers to participation, offering targeted support where appropriate.
 
----
+2. **Encourage effective study habits:** Study hours show a positive relationship with exam performance, but the relationship is not unlimited. Rather than simply encouraging students to study for longer, schools could focus on structured revision, study techniques and the quality of learning.
 
-##  What This Project Demonstrates
-- SQL aggregations and grouping
-- Calculated fields and derived metrics
-- Histogram creation
-- Dashboard layout and KPI design
-- Translating data into business-style insights
+3. **Evaluate tutoring provision:** Students receiving tutoring generally performed better, but the differences between groups were relatively small. Educational providers could assess which tutoring approaches are most effective and whether support is reaching students who need it most.
+
+4. **Investigate the decline in scores:** With an average score change of -7.84 points and only 32.39% of students improving, further investigation may be needed to understand why scores declined for much of the student population. This could help identify areas where additional academic support is required.
+
+## Limitations
+
+- The analysis identifies associations rather than proving cause and effect.
+- Other factors may influence exam performance, including prior attainment, learning environment and individual circumstances.
+- Differences between tutoring groups do not necessarily mean tutoring itself caused the differences in exam scores.
+- The dataset represents a particular sample of students, so findings should not automatically be generalised to all educational settings.
+
+## Conclusion
+
+This project demonstrates how SQL and Tableau can be used together to explore student performance, identify relationships between educational factors and communicate findings through an interactive dashboard.
+
+The analysis highlights attendance, study habits and tutoring as areas worth investigating, while also identifying a wider pattern of declining scores that may require further attention.
+
+The project helped develop practical skills in SQL querying, data analysis, KPI reporting and Tableau dashboard development.
