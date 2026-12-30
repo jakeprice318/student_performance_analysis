@@ -45,7 +45,7 @@ The Tableau dashboard brings the analysis together through four KPI indicators a
 - Tutoring Sessions vs Average Exam Score
 - Score Change Distribution
 
-![Student Performance Dashboard](screenshots/student-performance-dashboard.png)
+![Student Performance Dashboard](student-performance-dashboard.png)
 
 ## Recommendations
 
